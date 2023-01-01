@@ -1,0 +1,6 @@
+{
+  "name": "SCPDiscordLogs-qurre-2023",
+  "framework": "qurre",
+  "year": "2023",
+  "description": "Интеграция с Discord для логов и уведомлений"
+}
